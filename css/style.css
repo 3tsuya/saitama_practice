@@ -4,7 +4,7 @@ body{
 
 .inner {
   margin: 0 auto;
-  width: 1000px;
+  width: 100%;
 }
 
 /*header*/
@@ -19,7 +19,7 @@ body{
   transform:translate(-50%);
 
   background-color: #fff;
-  width: 3000px;
+  width: 100%;
 }
 
 .header__inner {
@@ -70,7 +70,7 @@ body{
 
 .header__search__btn:hover/*クリックできることをわかりやすく*/
 {
-  color:blue;
+  color:orange;
 }
 
 
@@ -138,8 +138,11 @@ p{
    TAB
    ================================== */
 @media screen and (max-width:1023px){
-  .inner, .header{
+  .inner {
   width:97%;
+  }
+  .header {
+    width: 100%;
   }
   .main__list{
     justify-content: center;
@@ -154,8 +157,12 @@ p{
    SP
    ================================== */
 @media screen and (max-width:767px){
-  .inner, .header{
+  .inner {
   width:97%;
+  }
+  }
+  .header {
+    width: 100%;
   }
    .article__title__text {
     font-size: 25px;
