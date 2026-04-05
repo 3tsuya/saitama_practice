@@ -1,0 +1,170 @@
+body{
+ padding-top:50px;
+}
+
+.inner {
+  margin: 0 auto;
+  width: 1000px;
+}
+
+/*header*/
+.header {
+  padding: 10px 0;
+  box-shadow: 0 0 8px 0;
+  z-index: 100;
+
+  position:fixed;/*headerの固定*/
+  top:0%;
+  left:50%;
+  transform:translate(-50%);
+
+  background-color: #fff;
+  width: 3000px;
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__menu {
+  height: 48px;
+  width: 48px;
+  padding: 14px;
+  border: none;
+  background-color: #fff;
+}
+
+.header__menu__line {
+  display: block;
+  background-color: #333;
+  height: 2px;
+  margin-top: 4px;
+}
+
+.header__menu__line:first-child {
+  margin-top: 0;
+}
+
+.header__logo {
+  width: 100px;
+  height: 33px;
+}
+
+.header__logo__img {
+  display: block;
+  width: 100%;
+}
+
+.header__search__btn {
+  color:#fff;/*文字色*/
+  background-color: #03a9f4;/*背景色*/
+  border-radius: 5px;/*枠線の丸み*/
+  text-decoration:none;
+  width: 88px;
+  padding: 12px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.header__search__btn:hover/*クリックできることをわかりやすく*/
+{
+  color:blue;
+}
+
+
+/*main*/
+.article {
+  padding: 40px 0;
+}
+
+.article__inner {
+  padding: 30px 10px;
+  border-radius: 4px;
+}
+
+.article__title__text {
+  text-align: center;/*見出しの中央寄せ*/
+  font-weight: bold;
+  font-size: 32px;
+  padding: 0 8px 16px;
+}
+
+.main__list {
+  margin-top: 80px;
+
+  display:flex;/*カード３枚並べ*/
+  flex-wrap: wrap;
+  gap:20px;
+
+  text-align: center;
+}
+
+.main__list__card {
+  border-radius: 4px;
+  padding: 30px 13px 80px;
+
+  width: 300px;/*横幅*/
+  height: 450px;/*縦幅*/
+  box-sizing: border-box;
+
+  border: 2px solid #ccc;
+}
+
+.card__img /*カードをカスタマイズ*/
+{ 
+  width: 120px;
+  margin-bottom:40px;
+}
+
+h2{
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom:40px;
+  background-color: red;
+}
+
+h2 a{
+  color:#fff;
+  text-decoration: none;
+}
+
+p{
+  font-size:16px;
+}
+
+/* ==================================
+   TAB
+   ================================== */
+@media screen and (max-width:1023px){
+  .inner, .header{
+  width:97%;
+  }
+  .main__list{
+    justify-content: center;
+  }
+  .main__list__card {
+  width: 320px;/*横幅*/
+  height: 400px;/*縦幅*/
+  }
+}
+
+/* ==================================
+   SP
+   ================================== */
+@media screen and (max-width:767px){
+  .inner, .header{
+  width:97%;
+  }
+   .article__title__text {
+    font-size: 25px;
+  }
+  .main__list{
+    justify-content: center;
+  }
+  .main__list__card {
+  width: 500px;/*横幅*/
+  height: 350px;/*縦幅*/
+  }
+}
